@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment &amp; Budget Disclaimer</title>
+  <style>
+    :root {
+      --navy: #17233c;
+      --blue: #2f69c5;
+      --gold: #e5ad42;
+      --light: #f6f8fc;
+      --text: #293449;
+      --muted: #667085;
+      --border: #dde4ef;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top right, rgba(47, 105, 197, 0.10), transparent 28rem),
+        var(--light);
+    }
+
+    .page {
+      width: min(900px, calc(100% - 32px));
+      margin: 48px auto;
+    }
+
+    .card {
+      overflow: hidden;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 16px 45px rgba(23, 35, 60, 0.10);
+    }
+
+    .header {
+      position: relative;
+      padding: 38px 44px 34px;
+      color: #fff;
+      background: var(--navy);
+    }
+
+    .header::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 220px;
+      height: 5px;
+      background: var(--gold);
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: #b9cbea;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.75rem, 5vw, 2.55rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+
+    .effective {
+      margin: 12px 0 0;
+      color: #d8e1f1;
+      font-size: 0.95rem;
+    }
+
+    .content {
+      padding: 36px 44px 42px;
+    }
+
+    .notice {
+      margin: 0 0 28px;
+      padding: 18px 20px;
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      background: #fff9ed;
+      font-size: 1.02rem;
+      line-height: 1.65;
+    }
+
+    section { margin-top: 26px; }
+
+    h2 {
+      margin: 0 0 10px;
+      color: var(--navy);
+      font-size: 1.12rem;
+    }
+
+    p, li {
+      font-size: 0.98rem;
+      line-height: 1.72;
+    }
+
+    p { margin: 0; }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+
+    li { margin: 7px 0; }
+
+    .footer {
+      margin-top: 34px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 600px) {
+      .page { width: min(100% - 20px, 900px); margin: 20px auto; }
+      .header { padding: 30px 24px 26px; }
+      .content { padding: 28px 24px 32px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="card">
+      <header class="header">
+        <p class="eyebrow">Financial Information Notice</p>
+        <h1>Payment &amp; Budget Disclaimer</h1>
+        <p class="effective">Effective date: December 6, 2026</p>
+      </header>
+
+      <div class="content">
+        <p class="notice">
+          <strong>Please read carefully:</strong> The payment, cost, pricing, and budget information provided through this service is for general informational and planning purposes only. It is not a guarantee of cost, availability, payment terms, or financial outcome.
+        </p>
+
+        <section>
+          <h2>Estimates and calculations</h2>
+          <p>Amounts may be estimates and can change due to interest rates, taxes, fees, timing, eligibility, currency conversion, vendor policies, or incomplete or inaccurate information. Actual balances, charges, payments, and available funds should be confirmed directly with the relevant financial institution or provider.</p>
+        </section>
+
+        <section>
+          <h2>No financial advice</h2>
+          <p>This information does not constitute financial, investment, accounting, tax, legal, or credit advice. Users should consult a qualified professional before making financial decisions or commitments based on this material.</p>
+        </section>
+
+        <section>
+          <h2>User responsibility</h2>
+          <ul>
+            <li>Verify all amounts before authorizing any payment or purchase.</li>
+            <li>Maintain sufficient funds and account for pending or recurring transactions.</li>
+            <li>Review statements, contracts, and terms provided by the payment or service provider.</li>
+            <li>Do not rely solely on automated estimates or projections for budgeting decisions.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Limitation of liability</h2>
+          <p>To the fullest extent permitted by applicable law, the owner and operators of this service disclaim liability for any direct or indirect loss, damages, fees, penalties, or financial consequences arising from reliance on, delays in, errors in, or omissions from the information presented.</p>
+        </section>
+
+        <footer class="footer">
+          By using this service, you acknowledge and accept this disclaimer. If you do not agree, discontinue use and seek information directly from your financial institution or provider.
+        </footer>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
